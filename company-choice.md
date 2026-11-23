@@ -2,7 +2,7 @@
 
 ## Empresa seleccionada: **TrackFlow**
 
-TrackFlow es una empresa de logística de última milla y almacén (EE. UU. + España). Ver `trackflow-BRIEFING.md`.
+TrackFlow es una empresa de logística de última milla y almacén (EE. UU. + España). Ver [CONTEXT.es.md](./CONTEXT.es.md).
 
 ## Motivo de la elección
 
